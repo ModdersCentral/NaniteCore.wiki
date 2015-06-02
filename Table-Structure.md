@@ -7,4 +7,5 @@ v1.0.0.0 Table Scheme (TBD - To Be Decided)
 | Column Count | Uint16 | 00 00       | n/a  | For Quick loading Columns, and, calculating header height |
 
 v1.0.0.0 Reserved Column name(s)
+
 deleted - Checks if column has been deleted (so that the TotalRows Query works)
